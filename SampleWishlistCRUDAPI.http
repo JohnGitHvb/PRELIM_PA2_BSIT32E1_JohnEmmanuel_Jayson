@@ -1,0 +1,6 @@
+@SampleWishlistCRUDAPI_HostAddress = http://localhost:5257
+
+GET {{SampleWishlistCRUDAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
